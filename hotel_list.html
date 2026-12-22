@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cherry Land | Our Rooms</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo">Cherry Land</a>
+            <div class="nav-list">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#about">About</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                    <li><a class="active" href="hotel_list.html">Hotel</a></li>
+                </ul>
+            </div>
+            <a class="login" href="#login">Login</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="room-tour">
+            <img src="pictures/resort-hero.png" alt="Luxury hotel room">
+            <div class="room-status">
+                <h3>Stay in comfort</h3>
+                <h1>Our Rooms</h1>
+                <p>Find the perfect room for your stay.</p>
+            </div>
+        </section>
+
+        <nav class="view-room" aria-label="Room categories">
+            <a href="#all-rooms">All Rooms</a>
+            <a href="#standard">Standard</a>
+            <a href="#deluxe">Deluxe</a>
+            <a href="#executive">Executive</a>
+            <a href="#suite">Suite</a>
+        </nav>
+
+        <section class="room-list" id="all-rooms" aria-label="Available hotel rooms">
+            <article class="room" id="standard">
+                <div class="jpg">
+                    <img src="pictures/images.jpg" alt="Standard hotel room with king bed">
+                </div>
+                <div class="room-card-status">
+                    <h2>Standard Room</h2>
+                    <p>A comfortable room with modern design and a cozy atmosphere.</p>
+                    <div class="room-details">
+                        <span><i class="fa-solid fa-bed"></i> 1 King Bed</span>
+                        <span><i class="fa-solid fa-users"></i> 2 Guests</span>
+                        <span><i class="fa-solid fa-expand"></i> 28 m²</span>
+                    </div>
+                    <div class="room-bottom">
+                        <h2>$39.99 <small>/ Night</small></h2>
+                        <a href="room_details.html">View Details <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="room" id="deluxe">
+                <div class="jpg">
+                    <img src="pictures/Deluxe-Room-King-Bed-1-2200x1200.jpg" alt="Deluxe hotel room with king bed">
+                </div>
+                <div class="room-card-status">
+                    <h2>Deluxe Room</h2>
+                    <p>A spacious and stylish room with a beautiful city view.</p>
+                    <div class="room-details">
+                        <span><i class="fa-solid fa-bed"></i> 2 King Beds</span>
+                        <span><i class="fa-solid fa-users"></i> 2 Guests</span>
+                        <span><i class="fa-solid fa-expand"></i> 31 m²</span>
+                    </div>
+                    <div class="room-bottom">
+                        <h2>$59.99 <small>/ Night</small></h2>
+                        <a href="room_details.html">View Details <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="room" id="executive">
+                <div class="jpg">
+                    <img src="pictures/Executive-room-1-1.jpg" alt="Executive suite hotel room">
+                </div>
+                <div class="room-card-status">
+                    <h2>Executive Suite</h2>
+                    <p>A premium suite with a separate living area for extra comfort.</p>
+                    <div class="room-details">
+                        <span><i class="fa-solid fa-bed"></i> 2 King Beds</span>
+                        <span><i class="fa-solid fa-users"></i> 2 Guests</span>
+                        <span><i class="fa-solid fa-expand"></i> 36 m²</span>
+                    </div>
+                    <div class="room-bottom">
+                        <h2>$79.99 <small>/ Night</small></h2>
+                        <a href="room_details.html">View Details <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </article>
+        </section>
+    </main>
+</body>
+</html>
